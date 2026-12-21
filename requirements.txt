@@ -1,0 +1,6 @@
+pyserial
+pillow
+reportlab
+openpyxl
+opencv-python-headless
+pywin32
